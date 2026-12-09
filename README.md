@@ -58,6 +58,11 @@ These results were obtained through local cross-validation and do not represent 
 The `Advanced_Ensemble_Final.csv` file contains the predicted ages for all 96 test images.
 
 ## Conclusion
+Leaderboard Position: 4th Place
+- Name: Sai Sathwika Devu
+- Public leaderboard score: 4.81
+- Previous score: 9.47
+- Error reduction: 49.21%
 
 The advanced ensemble approach improved age prediction performance by combining multiple pretrained models with regression and residual learning techniques. The validation RMSE was reduced from 6.1994 to 4.6234.
 
